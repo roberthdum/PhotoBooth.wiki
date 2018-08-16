@@ -13,6 +13,8 @@ Subida a twitter
 Subida a facebook 
 Librerias con codigo De terceros 
 Se utiliza FluidKit
+Se utiliza WpfCamera
+Se utiliza WpfPageTransition
 
 Tecnología Utilizada 
 Framework 4.5
